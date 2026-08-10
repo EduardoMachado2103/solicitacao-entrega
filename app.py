@@ -42,7 +42,7 @@ body {
     background: linear-gradient(
         135deg,
         #331230,
-        #006411
+        #415786
     );
 
     display: flex;
